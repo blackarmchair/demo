@@ -1,0 +1,67 @@
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+/* Entity states */
+.entity_draft {
+  background-color: #e9ecef;
+  color: var(--color-state-draft);
+}
+
+.entity_in_progress {
+  background-color: #cfe2ff;
+  color: var(--color-state-in-progress);
+}
+
+.entity_in_review {
+  background-color: #fff3cd;
+  color: #997404;
+}
+
+.entity_approved {
+  background-color: #d1e7dd;
+  color: var(--color-state-approved);
+}
+
+.entity_closed {
+  background-color: #e2d9f3;
+  color: var(--color-state-closed);
+}
+
+/* Task states */
+.task_todo {
+  background-color: #e9ecef;
+  color: var(--color-state-draft);
+}
+
+.task_in_progress {
+  background-color: #cfe2ff;
+  color: var(--color-state-in-progress);
+}
+
+.task_done {
+  background-color: #d1e7dd;
+  color: var(--color-state-approved);
+}
+
+/* Review statuses */
+.review_pending {
+  background-color: #fff3cd;
+  color: #997404;
+}
+
+.review_approved {
+  background-color: #d1e7dd;
+  color: var(--color-state-approved);
+}
+
+.review_rejected {
+  background-color: #f8d7da;
+  color: var(--color-danger);
+}

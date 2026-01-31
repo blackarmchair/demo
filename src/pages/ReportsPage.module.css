@@ -1,0 +1,126 @@
+.page {
+  max-width: 900px;
+}
+
+.page h1 {
+  margin-bottom: var(--space-lg);
+}
+
+.section {
+  margin-bottom: var(--space-xl);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+
+.section h2 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-md);
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.barRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.barLabel {
+  width: 100px;
+  text-align: right;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.barTrack {
+  flex: 1;
+  height: 28px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: var(--radius-sm);
+  min-width: 2px;
+  transition: width 0.3s ease;
+}
+
+.bar_draft {
+  background-color: var(--color-state-draft);
+}
+
+.bar_in_progress {
+  background-color: var(--color-state-in-progress);
+}
+
+.bar_in_review {
+  background-color: var(--color-state-in-review);
+}
+
+.bar_approved {
+  background-color: var(--color-state-approved);
+}
+
+.bar_closed {
+  background-color: var(--color-state-closed);
+}
+
+.barCount {
+  width: 30px;
+  text-align: right;
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+}
+
+.metricsRow {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.metricCard {
+  flex: 1;
+  min-width: 200px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+
+.metricCard h2 {
+  font-size: var(--font-size-base);
+  margin-bottom: var(--space-md);
+  color: var(--color-text-muted);
+}
+
+.metricGrid {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.metricValue {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.metricLabel {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-top: var(--space-xs);
+}
